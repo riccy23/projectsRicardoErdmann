@@ -1,0 +1,13 @@
+{
+    "authors": [
+        {
+            "first_name": "Ricardo",
+            "last_name": "Erdmann",
+            "matriculation_number": "5465215"
+        }
+    ],
+    "evaluation_result": null,
+    "id": "846467ca-f0f6-4a28-bd50-2f9b96872dbf",
+    "timestamp_ns": 1747142557538443951,
+    "upload_log": "[2025-05-13 15:22:37.528263] Received submission 846467ca-f0f6-4a28-bd50-2f9b96872dbf\n[2025-05-13 15:22:37.528337] Ip: 172.18.0.4\n[2025-05-13 15:22:37.528374] Team members: [('Erdmann', 'Ricardo', '5465215')]\n[2025-05-13 15:22:37.538736] Your submission was ACCEPTED for course 'Betriebssysteme-ss25', assignment 'shell-basic'.\n[2025-05-13 15:22:37.538772] Your submission has the id 846467ca-f0f6-4a28-bd50-2f9b96872dbf.\n[2025-05-13 15:22:37.540320] This assignment is currently not automatically evaluated.\n[2025-05-13 15:22:37.540361] You will receive more information about the evaluation from your lecturer\n\n"
+}

@@ -1,0 +1,30 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_OUTPUT_EXCMD	mixed	/number, pattern, mixed, or combineV2/
+!_TAG_OUTPUT_FILESEP	slash	/slash or backslash/
+!_TAG_OUTPUT_MODE	u-ctags	/u-ctags or e-ctags/
+!_TAG_PATTERN_LENGTH_LIMIT	96	/0 for no limit/
+!_TAG_PROC_CWD	/home/ricardokali/Desktop/uni_linux/betriebssysteme/bs-repo/hausuebung/hu2/	//
+!_TAG_PROGRAM_AUTHOR	Universal Ctags Team	//
+!_TAG_PROGRAM_NAME	Universal Ctags	/Derived from Exuberant Ctags/
+!_TAG_PROGRAM_URL	https://ctags.io/	/official site/
+!_TAG_PROGRAM_VERSION	5.9.0	//
+FORMAT_BOOL	memory/src/output_utility.c	/^#define FORMAT_BOOL(/;"	d	file:
+SPL_VMM_H	memory/src/vmm.h	/^#define SPL_VMM_H$/;"	d
+Statistics	memory/src/vmm.h	/^} Statistics;$/;"	t	typeref:struct:__anon577ee60a0108
+VMM_OUTPUT_UTILITY_H	memory/src/output_utility.h	/^#define VMM_OUTPUT_UTILITY_H$/;"	d
+__anon577ee60a0108	memory/src/vmm.h	/^typedef struct {$/;"	s
+addresses_path	memory/src/main.c	/^    char *addresses_path;$/;"	m	struct:command_line_arguments	typeref:typename:char *	file:
+backing_path	memory/src/main.c	/^    char *backing_path;$/;"	m	struct:command_line_arguments	typeref:typename:char *	file:
+command_line_arguments	memory/src/main.c	/^typedef struct command_line_arguments {$/;"	s	file:
+command_line_arguments	memory/src/main.c	/^} command_line_arguments;$/;"	t	typeref:struct:command_line_arguments	file:
+main	memory/src/main.c	/^int main(int argc, char **argv) {$/;"	f	typeref:typename:int
+pagetable_hits	memory/src/vmm.h	/^    int pagetable_hits; \/\/ Counts the number of pagetable hits (A tlb hit counts as pagetable /;"	m	struct:__anon577ee60a0108	typeref:typename:int
+parse_command_line_arguments	memory/src/main.c	/^static command_line_arguments parse_command_line_arguments(int argc, char **argv) {$/;"	f	typeref:typename:command_line_arguments	file:
+print_access_results	memory/src/output_utility.c	/^void print_access_results(int virtual_address, int physical_address, unsigned char value, bool t/;"	f	typeref:typename:void
+showUsage	memory/src/main.c	/^static void showUsage(FILE *out, const char *myself) {$/;"	f	typeref:typename:void	file:
+simulate_virtual_memory_accesses	memory/src/vmm.c	/^Statistics simulate_virtual_memory_accesses(FILE *fd_addresses, FILE *fd_backing) {$/;"	f	typeref:typename:Statistics
+statistics_initialize	memory/src/vmm.c	/^static void statistics_initialize(Statistics *stats) {$/;"	f	typeref:typename:void	file:
+tlb_hits	memory/src/vmm.h	/^    int tlb_hits;   \/\/ Counts the number of tlb hits$/;"	m	struct:__anon577ee60a0108	typeref:typename:int
+total_memory_accesses	memory/src/vmm.h	/^    int total_memory_accesses;  \/\/ Counts the total number of addresses simulated$/;"	m	struct:__anon577ee60a0108	typeref:typename:int
+usageError	memory/src/main.c	/^static void usageError(const char *myself, const char *fmt, ...) {$/;"	f	typeref:typename:void	file:

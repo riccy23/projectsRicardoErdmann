@@ -1,0 +1,510 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_OUTPUT_EXCMD	mixed	/number, pattern, mixed, or combineV2/
+!_TAG_OUTPUT_FILESEP	slash	/slash or backslash/
+!_TAG_OUTPUT_MODE	u-ctags	/u-ctags or e-ctags/
+!_TAG_PATTERN_LENGTH_LIMIT	96	/0 for no limit/
+!_TAG_PROC_CWD	/home/ricardokali/Desktop/uni_linux/betriebssysteme/bs-repo/hausuebung/hu1/	//
+!_TAG_PROGRAM_AUTHOR	Universal Ctags Team	//
+!_TAG_PROGRAM_NAME	Universal Ctags	/Derived from Exuberant Ctags/
+!_TAG_PROGRAM_URL	https://ctags.io/	/official site/
+!_TAG_PROGRAM_VERSION	5.9.0	//
+AND	bshell/src/tokenparser.h	/^    AND = 258,                     \/* AND  *\/$/;"	e	enum:yytokentype
+APPEND	bshell/src/tokenparser.h	/^    APPEND = 260,                  \/* APPEND  *\/$/;"	e	enum:yytokentype
+BEGIN	bshell/src/tokenscanner.c	/^#define BEGIN /;"	d	file:
+CC	bshell/src/Makefile	/^CC = gcc$/;"	m
+CFLAGS	bshell/src/Makefile	/^CFLAGS  = -std=c99$/;"	m
+COMMAND_H	bshell/src/command.h	/^#define COMMAND_H$/;"	d
+C_AND	bshell/src/command.h	/^    C_AND,           \/* using "&&" *\/$/;"	e	enum:__anondea41bda0103
+C_EMPTY	bshell/src/command.h	/^    C_EMPTY,         \/* empty command*\/$/;"	e	enum:__anondea41bda0103
+C_IF	bshell/src/command.h	/^    C_IF,            \/* conditional construct*\/$/;"	e	enum:__anondea41bda0103
+C_OR	bshell/src/command.h	/^    C_OR,            \/* using "||" *\/$/;"	e	enum:__anondea41bda0103
+C_PIPE	bshell/src/command.h	/^    C_PIPE,          \/* using "|"  *\/$/;"	e	enum:__anondea41bda0103
+C_SEQUENCE	bshell/src/command.h	/^    C_SEQUENCE,      \/* sequence of commands using ";"*\/$/;"	e	enum:__anondea41bda0103
+C_SIMPLE	bshell/src/command.h	/^    C_SIMPLE,        \/* plain simple command*\/$/;"	e	enum:__anondea41bda0103
+C_WHILE	bshell/src/command.h	/^    C_WHILE          \/* loop construct *\/$/;"	e	enum:__anondea41bda0103
+Command	bshell/src/command.h	/^} Command;$/;"	t	typeref:struct:command
+CommandSequence	bshell/src/command.h	/^} CommandSequence;$/;"	t	typeref:struct:__anondea41bda0608
+CommandType	bshell/src/command.h	/^} CommandType;$/;"	t	typeref:enum:__anondea41bda0103
+DEBUG	bshell/src/debug.h	/^#define DEBUG /;"	d
+DEBUG_H	bshell/src/debug.h	/^#define DEBUG_H$/;"	d
+ECHO	bshell/src/tokenscanner.c	/^#define ECHO /;"	d	file:
+ECHO	bshell/src/tokenscanner.c	/^ECHO;$/;"	v	typeref:typename:YY_RULE_SETUP
+ELSE	bshell/src/tokenparser.h	/^    ELSE = 263,                    \/* ELSE  *\/$/;"	e	enum:yytokentype
+EOB_ACT_CONTINUE_SCAN	bshell/src/tokenscanner.c	/^#define EOB_ACT_CONTINUE_SCAN /;"	d	file:
+EOB_ACT_END_OF_FILE	bshell/src/tokenscanner.c	/^#define EOB_ACT_END_OF_FILE /;"	d	file:
+EOB_ACT_LAST_MATCH	bshell/src/tokenscanner.c	/^#define EOB_ACT_LAST_MATCH /;"	d	file:
+EXECUTE_H	bshell/src/execute.h	/^#define EXECUTE_H$/;"	d
+EXIT_SUCCESS	bshell/src/tokenparser.c	/^#      define EXIT_SUCCESS /;"	d	file:
+EXIT_SUCCESS	bshell/src/tokenparser.c	/^#    define EXIT_SUCCESS /;"	d	file:
+FI	bshell/src/tokenparser.h	/^    FI = 264,                      \/* FI  *\/$/;"	e	enum:yytokentype
+FLEXINT_H	bshell/src/tokenscanner.c	/^#define FLEXINT_H$/;"	d	file:
+FLEX_BETA	bshell/src/tokenscanner.c	/^#define FLEX_BETA$/;"	d	file:
+FLEX_SCANNER	bshell/src/tokenscanner.c	/^#define FLEX_SCANNER$/;"	d	file:
+HELPER_H	bshell/src/helper.h	/^#define HELPER_H$/;"	d
+IF	bshell/src/tokenparser.h	/^    IF = 261,                      \/* IF  *\/$/;"	e	enum:yytokentype
+INITIAL	bshell/src/tokenscanner.c	/^#define INITIAL /;"	d	file:
+INT16_MAX	bshell/src/tokenscanner.c	/^#define INT16_MAX /;"	d	file:
+INT16_MIN	bshell/src/tokenscanner.c	/^#define INT16_MIN /;"	d	file:
+INT32_MAX	bshell/src/tokenscanner.c	/^#define INT32_MAX /;"	d	file:
+INT32_MIN	bshell/src/tokenscanner.c	/^#define INT32_MIN /;"	d	file:
+INT8_MAX	bshell/src/tokenscanner.c	/^#define INT8_MAX /;"	d	file:
+INT8_MIN	bshell/src/tokenscanner.c	/^#define INT8_MIN /;"	d	file:
+LDFLAGS	bshell/src/Makefile	/^LDFLAGS = -lreadline$/;"	m
+LIST_H	bshell/src/list.h	/^#define LIST_H$/;"	d
+List	bshell/src/list.h	/^} List;$/;"	t	typeref:struct:list
+M_APPEND	bshell/src/command.h	/^    M_APPEND           \/* >> *\/$/;"	e	enum:__anondea41bda0203
+M_READ	bshell/src/command.h	/^    M_READ,            \/* <  *\/$/;"	e	enum:__anondea41bda0203
+M_WRITE	bshell/src/command.h	/^    M_WRITE,           \/* >  *\/$/;"	e	enum:__anondea41bda0203
+OR	bshell/src/tokenparser.h	/^    OR = 259,                      \/* OR  *\/$/;"	e	enum:yytokentype
+REJECT	bshell/src/tokenscanner.c	/^#define REJECT /;"	d	file:
+R_FD	bshell/src/command.h	/^    R_FD,$/;"	e	enum:__anondea41bda0303
+R_FILE	bshell/src/command.h	/^    R_FILE$/;"	e	enum:__anondea41bda0303
+Redirection	bshell/src/command.h	/^} Redirection;$/;"	t	typeref:struct:__anondea41bda0408
+RedirectionMode	bshell/src/command.h	/^} RedirectionMode;$/;"	t	typeref:enum:__anondea41bda0203
+RedirectionType	bshell/src/command.h	/^} RedirectionType;$/;"	t	typeref:enum:__anondea41bda0303
+SHELL_H	bshell/src/shell.h	/^#define SHELL_H$/;"	d
+SIZE_MAX	bshell/src/tokenscanner.c	/^#define SIZE_MAX /;"	d	file:
+STATUSLIST_H	bshell/src/statuslist.h	/^#define STATUSLIST_H$/;"	d
+STRING	bshell/src/tokenparser.h	/^    STRING = 265,                  \/* STRING  *\/$/;"	e	enum:yytokentype
+SimpleCommand	bshell/src/command.h	/^typedef struct SimpleCommand {$/;"	s
+SimpleCommand	bshell/src/command.h	/^} SimpleCommand;$/;"	t	typeref:struct:SimpleCommand
+StringBuffer	bshell/src/stringbuffer.h	/^} StringBuffer;$/;"	t	typeref:struct:__anon45e892ac0108
+TARGET	bshell/src/Makefile	/^TARGET = shell$/;"	m
+THEN	bshell/src/tokenparser.h	/^    THEN = 262,                    \/* THEN  *\/$/;"	e	enum:yytokentype
+UINT16_MAX	bshell/src/tokenscanner.c	/^#define UINT16_MAX /;"	d	file:
+UINT32_MAX	bshell/src/tokenscanner.c	/^#define UINT32_MAX /;"	d	file:
+UINT8_MAX	bshell/src/tokenscanner.c	/^#define UINT8_MAX /;"	d	file:
+UINT_LEAST16_MAX	bshell/src/tokenparser.c	/^# define UINT_LEAST16_MAX /;"	d	file:
+UINT_LEAST8_MAX	bshell/src/tokenparser.c	/^# define UINT_LEAST8_MAX /;"	d	file:
+UNDEF	bshell/src/tokenparser.h	/^    UNDEF = 266                    \/* UNDEF  *\/$/;"	e	enum:yytokentype
+YYABORT	bshell/src/tokenparser.c	/^#define YYABORT /;"	d	file:
+YYACCEPT	bshell/src/tokenparser.c	/^#define YYACCEPT /;"	d	file:
+YYARGS_MAX	bshell/src/tokenparser.c	/^  enum { YYARGS_MAX = 5 };$/;"	e	enum:yysyntax_error::__anon1e69fd440303	file:
+YYBACKUP	bshell/src/tokenparser.c	/^#define YYBACKUP(/;"	d	file:
+YYBISON	bshell/src/tokenparser.c	/^#define YYBISON /;"	d	file:
+YYBISON_VERSION	bshell/src/tokenparser.c	/^#define YYBISON_VERSION /;"	d	file:
+YYCASE_	bshell/src/tokenparser.c	/^#define YYCASE_(/;"	d	file:
+YYCOPY	bshell/src/tokenparser.c	/^#   define YYCOPY(/;"	d	file:
+YYCOPY_NEEDED	bshell/src/tokenparser.c	/^# define YYCOPY_NEEDED /;"	d	file:
+YYDEBUG	bshell/src/tokenparser.c	/^#define YYDEBUG /;"	d	file:
+YYDEBUG	bshell/src/tokenparser.h	/^# define YYDEBUG /;"	d
+YYDPRINTF	bshell/src/tokenparser.c	/^# define YYDPRINTF(/;"	d	file:
+YYEMPTY	bshell/src/tokenparser.h	/^    YYEMPTY = -2,$/;"	e	enum:yytokentype
+YYENOMEM	bshell/src/tokenparser.c	/^enum { YYENOMEM = -2 };$/;"	e	enum:__anon1e69fd440103	file:
+YYEOF	bshell/src/tokenparser.h	/^    YYEOF = 0,                     \/* "end of file"  *\/$/;"	e	enum:yytokentype
+YYERRCODE	bshell/src/tokenparser.c	/^#define YYERRCODE /;"	d	file:
+YYERROR	bshell/src/tokenparser.c	/^#define YYERROR /;"	d	file:
+YYFINAL	bshell/src/tokenparser.c	/^#define YYFINAL /;"	d	file:
+YYFPRINTF	bshell/src/tokenparser.c	/^#  define YYFPRINTF /;"	d	file:
+YYFREE	bshell/src/tokenparser.c	/^#   define YYFREE /;"	d	file:
+YYINITDEPTH	bshell/src/tokenparser.c	/^# define YYINITDEPTH /;"	d	file:
+YYLAST	bshell/src/tokenparser.c	/^#define YYLAST /;"	d	file:
+YYMALLOC	bshell/src/tokenparser.c	/^#   define YYMALLOC /;"	d	file:
+YYMAXDEPTH	bshell/src/tokenparser.c	/^# define YYMAXDEPTH /;"	d	file:
+YYMAXUTOK	bshell/src/tokenparser.c	/^#define YYMAXUTOK /;"	d	file:
+YYNNTS	bshell/src/tokenparser.c	/^#define YYNNTS /;"	d	file:
+YYNOMEM	bshell/src/tokenparser.c	/^#define YYNOMEM /;"	d	file:
+YYNRULES	bshell/src/tokenparser.c	/^#define YYNRULES /;"	d	file:
+YYNSTATES	bshell/src/tokenparser.c	/^#define YYNSTATES /;"	d	file:
+YYNTOKENS	bshell/src/tokenparser.c	/^#define YYNTOKENS /;"	d	file:
+YYPACT_NINF	bshell/src/tokenparser.c	/^#define YYPACT_NINF /;"	d	file:
+YYPOPSTACK	bshell/src/tokenparser.c	/^#define YYPOPSTACK(/;"	d	file:
+YYPTRDIFF_MAXIMUM	bshell/src/tokenparser.c	/^#  define YYPTRDIFF_MAXIMUM /;"	d	file:
+YYPTRDIFF_T	bshell/src/tokenparser.c	/^#  define YYPTRDIFF_T /;"	d	file:
+YYPULL	bshell/src/tokenparser.c	/^#define YYPULL /;"	d	file:
+YYPURE	bshell/src/tokenparser.c	/^#define YYPURE /;"	d	file:
+YYPUSH	bshell/src/tokenparser.c	/^#define YYPUSH /;"	d	file:
+YYRECOVERING	bshell/src/tokenparser.c	/^#define YYRECOVERING(/;"	d	file:
+YYSIZEOF	bshell/src/tokenparser.c	/^#define YYSIZEOF(/;"	d	file:
+YYSIZE_MAXIMUM	bshell/src/tokenparser.c	/^#define YYSIZE_MAXIMUM /;"	d	file:
+YYSIZE_T	bshell/src/tokenparser.c	/^#  define YYSIZE_T /;"	d	file:
+YYSKELETON_NAME	bshell/src/tokenparser.c	/^#define YYSKELETON_NAME /;"	d	file:
+YYSTACK_ALLOC	bshell/src/tokenparser.c	/^#    define YYSTACK_ALLOC /;"	d	file:
+YYSTACK_ALLOC	bshell/src/tokenparser.c	/^#  define YYSTACK_ALLOC /;"	d	file:
+YYSTACK_ALLOC_MAXIMUM	bshell/src/tokenparser.c	/^#   define YYSTACK_ALLOC_MAXIMUM /;"	d	file:
+YYSTACK_BYTES	bshell/src/tokenparser.c	/^# define YYSTACK_BYTES(/;"	d	file:
+YYSTACK_FREE	bshell/src/tokenparser.c	/^#  define YYSTACK_FREE /;"	d	file:
+YYSTACK_FREE	bshell/src/tokenparser.c	/^#  define YYSTACK_FREE(/;"	d	file:
+YYSTACK_GAP_MAXIMUM	bshell/src/tokenparser.c	/^# define YYSTACK_GAP_MAXIMUM /;"	d	file:
+YYSTACK_RELOCATE	bshell/src/tokenparser.c	/^# define YYSTACK_RELOCATE(/;"	d	file:
+YYSTATE	bshell/src/tokenscanner.c	/^#define YYSTATE /;"	d	file:
+YYSTYPE	bshell/src/tokenparser.h	/^typedef union YYSTYPE YYSTYPE;$/;"	t	typeref:union:YYSTYPE
+YYSTYPE	bshell/src/tokenparser.h	/^union YYSTYPE$/;"	u
+YYSTYPE_IS_DECLARED	bshell/src/tokenparser.h	/^# define YYSTYPE_IS_DECLARED /;"	d
+YYSTYPE_IS_TRIVIAL	bshell/src/tokenparser.h	/^# define YYSTYPE_IS_TRIVIAL /;"	d
+YYSYMBOL_12_	bshell/src/tokenparser.c	/^  YYSYMBOL_12_ = 12,                       \/* ';'  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_13_n_	bshell/src/tokenparser.c	/^  YYSYMBOL_13_n_ = 13,                     \/* '\\n'  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_14_	bshell/src/tokenparser.c	/^  YYSYMBOL_14_ = 14,                       \/* '|'  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_15_	bshell/src/tokenparser.c	/^  YYSYMBOL_15_ = 15,                       \/* '>'  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_16_	bshell/src/tokenparser.c	/^  YYSYMBOL_16_ = 16,                       \/* '<'  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_17_	bshell/src/tokenparser.c	/^  YYSYMBOL_17_ = 17,                       \/* '&'  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_20_1	bshell/src/tokenparser.c	/^  YYSYMBOL_20_1 = 20,                      \/* $@1  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_AND	bshell/src/tokenparser.c	/^  YYSYMBOL_AND = 3,                        \/* AND  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_APPEND	bshell/src/tokenparser.c	/^  YYSYMBOL_APPEND = 5,                     \/* APPEND  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_Command	bshell/src/tokenparser.c	/^  YYSYMBOL_Command = 21,                   \/* Command  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_CommandAnd	bshell/src/tokenparser.c	/^  YYSYMBOL_CommandAnd = 24,                \/* CommandAnd  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_CommandOr	bshell/src/tokenparser.c	/^  YYSYMBOL_CommandOr = 25,                 \/* CommandOr  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_CommandPipe	bshell/src/tokenparser.c	/^  YYSYMBOL_CommandPipe = 23,               \/* CommandPipe  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_CommandSequence	bshell/src/tokenparser.c	/^  YYSYMBOL_CommandSequence = 22,           \/* CommandSequence  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_ELSE	bshell/src/tokenparser.c	/^  YYSYMBOL_ELSE = 8,                       \/* ELSE  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_FI	bshell/src/tokenparser.c	/^  YYSYMBOL_FI = 9,                         \/* FI  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_IF	bshell/src/tokenparser.c	/^  YYSYMBOL_IF = 6,                         \/* IF  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_Line	bshell/src/tokenparser.c	/^  YYSYMBOL_Line = 19,                      \/* Line  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_OR	bshell/src/tokenparser.c	/^  YYSYMBOL_OR = 4,                         \/* OR  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_Redirection	bshell/src/tokenparser.c	/^  YYSYMBOL_Redirection = 27,               \/* Redirection  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_Redirections	bshell/src/tokenparser.c	/^  YYSYMBOL_Redirections = 26,              \/* Redirections  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_STRING	bshell/src/tokenparser.c	/^  YYSYMBOL_STRING = 10,                    \/* STRING  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_SimpleCommand	bshell/src/tokenparser.c	/^  YYSYMBOL_SimpleCommand = 28,             \/* SimpleCommand  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_StringType	bshell/src/tokenparser.c	/^  YYSYMBOL_StringType = 30                 \/* StringType  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_THEN	bshell/src/tokenparser.c	/^  YYSYMBOL_THEN = 7,                       \/* THEN  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_TokenStringSequence	bshell/src/tokenparser.c	/^  YYSYMBOL_TokenStringSequence = 29,       \/* TokenStringSequence  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_UNDEF	bshell/src/tokenparser.c	/^  YYSYMBOL_UNDEF = 11,                     \/* UNDEF  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_YYACCEPT	bshell/src/tokenparser.c	/^  YYSYMBOL_YYACCEPT = 18,                  \/* $accept  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_YYEMPTY	bshell/src/tokenparser.c	/^  YYSYMBOL_YYEMPTY = -2,$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_YYEOF	bshell/src/tokenparser.c	/^  YYSYMBOL_YYEOF = 0,                      \/* "end of file"  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_YYUNDEF	bshell/src/tokenparser.c	/^  YYSYMBOL_YYUNDEF = 2,                    \/* "invalid token"  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYSYMBOL_YYerror	bshell/src/tokenparser.c	/^  YYSYMBOL_YYerror = 1,                    \/* error  *\/$/;"	e	enum:yysymbol_kind_t	file:
+YYTABLES_NAME	bshell/src/tokenscanner.c	/^#define YYTABLES_NAME /;"	d	file:
+YYTABLE_NINF	bshell/src/tokenparser.c	/^#define YYTABLE_NINF /;"	d	file:
+YYTOKENTYPE	bshell/src/tokenparser.h	/^# define YYTOKENTYPE$/;"	d
+YYTRANSLATE	bshell/src/tokenparser.c	/^#define YYTRANSLATE(/;"	d	file:
+YYUNDEF	bshell/src/tokenparser.h	/^    YYUNDEF = 257,                 \/* "invalid token"  *\/$/;"	e	enum:yytokentype
+YY_	bshell/src/tokenparser.c	/^#   define YY_(/;"	d	file:
+YY_	bshell/src/tokenparser.c	/^#  define YY_(/;"	d	file:
+YY_ACCESSING_SYMBOL	bshell/src/tokenparser.c	/^#define YY_ACCESSING_SYMBOL(/;"	d	file:
+YY_ASSERT	bshell/src/tokenparser.c	/^#define YY_ASSERT(/;"	d	file:
+YY_ATTRIBUTE_PURE	bshell/src/tokenparser.c	/^#  define YY_ATTRIBUTE_PURE /;"	d	file:
+YY_ATTRIBUTE_PURE	bshell/src/tokenparser.c	/^#  define YY_ATTRIBUTE_PURE$/;"	d	file:
+YY_ATTRIBUTE_UNUSED	bshell/src/tokenparser.c	/^#  define YY_ATTRIBUTE_UNUSED /;"	d	file:
+YY_ATTRIBUTE_UNUSED	bshell/src/tokenparser.c	/^#  define YY_ATTRIBUTE_UNUSED$/;"	d	file:
+YY_AT_BOL	bshell/src/tokenscanner.c	/^#define YY_AT_BOL(/;"	d	file:
+YY_BREAK	bshell/src/tokenscanner.c	/^#define YY_BREAK /;"	d	file:
+YY_BUFFER_EOF_PENDING	bshell/src/tokenscanner.c	/^#define YY_BUFFER_EOF_PENDING /;"	d	file:
+YY_BUFFER_NEW	bshell/src/tokenscanner.c	/^#define YY_BUFFER_NEW /;"	d	file:
+YY_BUFFER_NORMAL	bshell/src/tokenscanner.c	/^#define YY_BUFFER_NORMAL /;"	d	file:
+YY_BUFFER_STATE	bshell/src/shell.c	/^typedef struct yy_buffer_state * YY_BUFFER_STATE;$/;"	t	typeref:struct:yy_buffer_state *	file:
+YY_BUFFER_STATE	bshell/src/tokenscanner.c	/^typedef struct yy_buffer_state *YY_BUFFER_STATE;$/;"	t	typeref:struct:yy_buffer_state *	file:
+YY_BUF_SIZE	bshell/src/tokenscanner.c	/^#define YY_BUF_SIZE /;"	d	file:
+YY_CAST	bshell/src/tokenparser.c	/^#   define YY_CAST(/;"	d	file:
+YY_CHAR	bshell/src/tokenscanner.c	/^typedef flex_uint8_t YY_CHAR;$/;"	t	typeref:typename:flex_uint8_t	file:
+YY_CURRENT_BUFFER	bshell/src/tokenscanner.c	/^#define YY_CURRENT_BUFFER /;"	d	file:
+YY_CURRENT_BUFFER_LVALUE	bshell/src/tokenscanner.c	/^#define YY_CURRENT_BUFFER_LVALUE /;"	d	file:
+YY_DECL	bshell/src/tokenscanner.c	/^#define YY_DECL /;"	d	file:
+YY_DECL_IS_OURS	bshell/src/tokenscanner.c	/^#define YY_DECL_IS_OURS /;"	d	file:
+YY_DO_BEFORE_ACTION	bshell/src/tokenscanner.c	/^#define YY_DO_BEFORE_ACTION /;"	d	file:
+YY_END_OF_BUFFER	bshell/src/tokenscanner.c	/^#define YY_END_OF_BUFFER /;"	d	file:
+YY_END_OF_BUFFER_CHAR	bshell/src/tokenscanner.c	/^#define YY_END_OF_BUFFER_CHAR /;"	d	file:
+YY_EXIT_FAILURE	bshell/src/tokenscanner.c	/^#define YY_EXIT_FAILURE /;"	d	file:
+YY_EXTRA_TYPE	bshell/src/tokenscanner.c	/^#define YY_EXTRA_TYPE /;"	d	file:
+YY_FATAL_ERROR	bshell/src/tokenscanner.c	/^#define YY_FATAL_ERROR(/;"	d	file:
+YY_FLEX_MAJOR_VERSION	bshell/src/tokenscanner.c	/^#define YY_FLEX_MAJOR_VERSION /;"	d	file:
+YY_FLEX_MINOR_VERSION	bshell/src/tokenscanner.c	/^#define YY_FLEX_MINOR_VERSION /;"	d	file:
+YY_FLEX_SUBMINOR_VERSION	bshell/src/tokenscanner.c	/^#define YY_FLEX_SUBMINOR_VERSION /;"	d	file:
+YY_FLUSH_BUFFER	bshell/src/tokenscanner.c	/^#define YY_FLUSH_BUFFER /;"	d	file:
+YY_IGNORE_MAYBE_UNINITIALIZED_BEGIN	bshell/src/tokenparser.c	/^#  define YY_IGNORE_MAYBE_UNINITIALIZED_BEGIN /;"	d	file:
+YY_IGNORE_MAYBE_UNINITIALIZED_BEGIN	bshell/src/tokenparser.c	/^# define YY_IGNORE_MAYBE_UNINITIALIZED_BEGIN$/;"	d	file:
+YY_IGNORE_MAYBE_UNINITIALIZED_END	bshell/src/tokenparser.c	/^# define YY_IGNORE_MAYBE_UNINITIALIZED_END /;"	d	file:
+YY_IGNORE_MAYBE_UNINITIALIZED_END	bshell/src/tokenparser.c	/^# define YY_IGNORE_MAYBE_UNINITIALIZED_END$/;"	d	file:
+YY_IGNORE_USELESS_CAST_BEGIN	bshell/src/tokenparser.c	/^# define YY_IGNORE_USELESS_CAST_BEGIN /;"	d	file:
+YY_IGNORE_USELESS_CAST_BEGIN	bshell/src/tokenparser.c	/^# define YY_IGNORE_USELESS_CAST_BEGIN$/;"	d	file:
+YY_IGNORE_USELESS_CAST_END	bshell/src/tokenparser.c	/^# define YY_IGNORE_USELESS_CAST_END /;"	d	file:
+YY_IGNORE_USELESS_CAST_END	bshell/src/tokenparser.c	/^# define YY_IGNORE_USELESS_CAST_END$/;"	d	file:
+YY_INITIAL_VALUE	bshell/src/tokenparser.c	/^# define YY_INITIAL_VALUE(/;"	d	file:
+YY_INPUT	bshell/src/tokenscanner.c	/^#define YY_INPUT(/;"	d	file:
+YY_INT_ALIGNED	bshell/src/tokenscanner.c	/^#define  YY_INT_ALIGNED /;"	d	file:
+YY_LESS_LINENO	bshell/src/tokenscanner.c	/^    #define YY_LESS_LINENO(/;"	d	file:
+YY_LINENO_REWIND_TO	bshell/src/tokenscanner.c	/^    #define YY_LINENO_REWIND_TO(/;"	d	file:
+YY_MORE_ADJ	bshell/src/tokenscanner.c	/^#define YY_MORE_ADJ /;"	d	file:
+YY_NEW_FILE	bshell/src/tokenscanner.c	/^#define YY_NEW_FILE /;"	d	file:
+YY_NO_INPUT	bshell/src/tokenscanner.c	/^#define YY_NO_INPUT /;"	d	file:
+YY_NULL	bshell/src/tokenscanner.c	/^#define YY_NULL /;"	d	file:
+YY_NULLPTR	bshell/src/tokenparser.c	/^#    define YY_NULLPTR /;"	d	file:
+YY_NULLPTR	bshell/src/tokenparser.c	/^#   define YY_NULLPTR /;"	d	file:
+YY_NUM_RULES	bshell/src/tokenscanner.c	/^#define YY_NUM_RULES /;"	d	file:
+YY_READ_BUF_SIZE	bshell/src/tokenscanner.c	/^#define YY_READ_BUF_SIZE /;"	d	file:
+YY_REDUCE_PRINT	bshell/src/tokenparser.c	/^# define YY_REDUCE_PRINT(/;"	d	file:
+YY_REINTERPRET_CAST	bshell/src/tokenparser.c	/^#   define YY_REINTERPRET_CAST(/;"	d	file:
+YY_RESTORE_YY_MORE_OFFSET	bshell/src/tokenscanner.c	/^#define YY_RESTORE_YY_MORE_OFFSET$/;"	d	file:
+YY_RULE_SETUP	bshell/src/tokenscanner.c	/^#define YY_RULE_SETUP /;"	d	file:
+YY_SC_TO_UI	bshell/src/tokenscanner.c	/^#define YY_SC_TO_UI(/;"	d	file:
+YY_STACK_PRINT	bshell/src/tokenparser.c	/^# define YY_STACK_PRINT(/;"	d	file:
+YY_START	bshell/src/tokenscanner.c	/^#define YY_START /;"	d	file:
+YY_START_STACK_INCR	bshell/src/tokenscanner.c	/^#define YY_START_STACK_INCR /;"	d	file:
+YY_STATE_BUF_SIZE	bshell/src/tokenscanner.c	/^#define YY_STATE_BUF_SIZE /;"	d	file:
+YY_STATE_EOF	bshell/src/tokenscanner.c	/^#define YY_STATE_EOF(/;"	d	file:
+YY_STDINT_H	bshell/src/tokenparser.c	/^#  define YY_STDINT_H$/;"	d	file:
+YY_STRUCT_YY_BUFFER_STATE	bshell/src/tokenscanner.c	/^#define YY_STRUCT_YY_BUFFER_STATE$/;"	d	file:
+YY_SYMBOL_PRINT	bshell/src/tokenparser.c	/^# define YY_SYMBOL_PRINT(/;"	d	file:
+YY_TYPEDEF_YY_BUFFER_STATE	bshell/src/tokenscanner.c	/^#define YY_TYPEDEF_YY_BUFFER_STATE$/;"	d	file:
+YY_TYPEDEF_YY_SIZE_T	bshell/src/tokenscanner.c	/^#define YY_TYPEDEF_YY_SIZE_T$/;"	d	file:
+YY_USE	bshell/src/tokenparser.c	/^# define YY_USE(/;"	d	file:
+YY_USER_ACTION	bshell/src/tokenscanner.c	/^#define YY_USER_ACTION$/;"	d	file:
+YY_YY_TOKENPARSER_H_INCLUDED	bshell/src/tokenparser.h	/^# define YY_YY_TOKENPARSER_H_INCLUDED$/;"	d
+YYerror	bshell/src/tokenparser.h	/^    YYerror = 256,                 \/* error  *\/$/;"	e	enum:yytokentype
+_GNU_SOURCE	bshell/src/execute.c	/^#define _GNU_SOURCE$/;"	d	file:
+_GNU_SOURCE	bshell/src/shell.c	/^#define _GNU_SOURCE$/;"	d	file:
+_GNU_SOURCE	bshell/src/statuslist.c	/^#define _GNU_SOURCE$/;"	d	file:
+__STDC_LIMIT_MACROS	bshell/src/tokenscanner.c	/^#define __STDC_LIMIT_MACROS /;"	d	file:
+__STRINGBUFFER_H_	bshell/src/stringbuffer.h	/^#define __STRINGBUFFER_H_$/;"	d
+__anon1e69fd440103	bshell/src/tokenparser.c	/^enum { YYENOMEM = -2 };$/;"	g	file:
+__anon1e69fd440208	bshell/src/tokenparser.c	/^{$/;"	s	file:
+__anon1e69fd440303	bshell/src/tokenparser.c	/^  enum { YYARGS_MAX = 5 };$/;"	g	function:yysyntax_error	file:
+__anon45e892ac0108	bshell/src/stringbuffer.h	/^typedef struct {$/;"	s
+__anondea41bda0103	bshell/src/command.h	/^typedef enum {$/;"	g
+__anondea41bda0203	bshell/src/command.h	/^typedef enum {$/;"	g
+__anondea41bda0303	bshell/src/command.h	/^typedef enum {$/;"	g
+__anondea41bda0408	bshell/src/command.h	/^typedef struct {$/;"	s
+__anondea41bda050a	bshell/src/command.h	/^    union {$/;"	u	struct:__anondea41bda0408
+__anondea41bda0608	bshell/src/command.h	/^typedef struct {$/;"	s
+all	bshell/src/Makefile	/^all: $(TARGET)$/;"	t
+alloca	bshell/src/tokenparser.c	/^#    define alloca /;"	d	file:
+background	bshell/src/command.h	/^  int background;$/;"	m	struct:SimpleCommand	typeref:typename:int
+builtin_hist	bshell/src/execute.c	/^static int builtin_hist(char ** command){$/;"	f	typeref:typename:int	file:
+cap	bshell/src/stringbuffer.h	/^    size_t cap;$/;"	m	struct:__anon45e892ac0108	typeref:typename:size_t
+check_background_execution	bshell/src/execute.c	/^int check_background_execution(Command * cmd){$/;"	f	typeref:typename:int
+clean	bshell/src/Makefile	/^clean: ; $(RM) foo $(objs) $(deps) tokenscanner.c tokenparser.c tokenparser.h *.output$/;"	t
+cmd	bshell/src/tokenparser.c	/^Command *cmd;$/;"	v	typeref:typename:Command *
+cmd	bshell/src/tokenparser.h	/^    Command *cmd;$/;"	m	union:YYSTYPE	typeref:typename:Command *
+command	bshell/src/command.h	/^typedef struct command {$/;"	s
+command_append	bshell/src/command.c	/^Command * command_append(int type, SimpleCommand * s_cmd, Command * cmd){$/;"	f	typeref:typename:Command *
+command_delete	bshell/src/command.c	/^void command_delete(Command *cmd) {$/;"	f	typeref:typename:void
+command_get	bshell/src/command.c	/^char * command_get(Command *cmd){$/;"	f	typeref:typename:char *
+command_list	bshell/src/command.h	/^  List *command_list;    \/*storage of SimpleCommand *\/$/;"	m	struct:__anondea41bda0608	typeref:typename:List *
+command_list_len	bshell/src/command.h	/^  int  command_list_len;$/;"	m	struct:__anondea41bda0608	typeref:typename:int
+command_new	bshell/src/command.c	/^Command * command_new(int type, SimpleCommand * cmd1, SimpleCommand * cmd2){$/;"	f	typeref:typename:Command *
+command_new_empty	bshell/src/command.c	/^Command * command_new_empty(){$/;"	f	typeref:typename:Command *
+command_print	bshell/src/command.c	/^void command_print(Command *cmd) {$/;"	f	typeref:typename:void
+command_sequence	bshell/src/command.h	/^    CommandSequence *command_sequence;$/;"	m	struct:command	typeref:typename:CommandSequence *
+command_token_counter	bshell/src/command.h	/^  int  command_token_counter;$/;"	m	struct:SimpleCommand	typeref:typename:int
+command_tokens	bshell/src/command.h	/^  char ** command_tokens;$/;"	m	struct:SimpleCommand	typeref:typename:char **
+command_type	bshell/src/command.h	/^    CommandType command_type;$/;"	m	struct:command	typeref:typename:CommandType
+cstring	bshell/src/stringbuffer.h	/^    char *cstring;$/;"	m	struct:__anon45e892ac0108	typeref:typename:char *
+current_readline_line	bshell/src/readlineparsing.c	/^char *current_readline_line = (char *)NULL;$/;"	v	typeref:typename:char *
+current_readline_line_index	bshell/src/readlineparsing.c	/^int current_readline_line_index = 0;$/;"	v	typeref:typename:int
+current_readline_prompt	bshell/src/readlineparsing.c	/^char *current_readline_prompt = (char *)NULL;$/;"	v	typeref:typename:char *
+debug_print	bshell/src/debug.h	/^#define debug_print(/;"	d
+delete_redirections	bshell/src/command.c	/^void delete_redirections(List * rd){$/;"	f	typeref:typename:void
+deps	bshell/src/Makefile	/^deps := $(objs:.o=.d)$/;"	m
+disable_signal	bshell/src/shell.c	/^void disable_signal(int signo, int flags){$/;"	f	typeref:typename:void
+disable_signals	bshell/src/shell.c	/^void disable_signals() {$/;"	f	typeref:typename:void
+dist-clean	bshell/src/Makefile	/^dist-clean:$/;"	t
+do_execute_simple	bshell/src/execute.c	/^static int do_execute_simple(SimpleCommand *cmd_s, int background){$/;"	f	typeref:typename:int	file:
+execute	bshell/src/execute.c	/^int execute(Command * cmd){$/;"	f	typeref:typename:int
+execute_fork	bshell/src/execute.c	/^static int execute_fork(SimpleCommand *cmd_s, int background){$/;"	f	typeref:typename:int	file:
+fdtty	bshell/src/shell.c	/^int fdtty;$/;"	v	typeref:typename:int
+flex_int16_t	bshell/src/tokenscanner.c	/^typedef int16_t flex_int16_t;$/;"	t	typeref:typename:int16_t	file:
+flex_int16_t	bshell/src/tokenscanner.c	/^typedef short int flex_int16_t;$/;"	t	typeref:typename:short int	file:
+flex_int32_t	bshell/src/tokenscanner.c	/^typedef int flex_int32_t;$/;"	t	typeref:typename:int	file:
+flex_int32_t	bshell/src/tokenscanner.c	/^typedef int32_t flex_int32_t;$/;"	t	typeref:typename:int32_t	file:
+flex_int8_t	bshell/src/tokenscanner.c	/^typedef int8_t flex_int8_t;$/;"	t	typeref:typename:int8_t	file:
+flex_int8_t	bshell/src/tokenscanner.c	/^typedef signed char flex_int8_t;$/;"	t	typeref:typename:signed char	file:
+flex_uint16_t	bshell/src/tokenscanner.c	/^typedef uint16_t flex_uint16_t;$/;"	t	typeref:typename:uint16_t	file:
+flex_uint16_t	bshell/src/tokenscanner.c	/^typedef unsigned short int flex_uint16_t;$/;"	t	typeref:typename:unsigned short int	file:
+flex_uint32_t	bshell/src/tokenscanner.c	/^typedef uint32_t flex_uint32_t;$/;"	t	typeref:typename:uint32_t	file:
+flex_uint32_t	bshell/src/tokenscanner.c	/^typedef unsigned int flex_uint32_t;$/;"	t	typeref:typename:unsigned int	file:
+flex_uint8_t	bshell/src/tokenscanner.c	/^typedef uint8_t flex_uint8_t;$/;"	t	typeref:typename:uint8_t	file:
+flex_uint8_t	bshell/src/tokenscanner.c	/^typedef unsigned char flex_uint8_t; $/;"	t	typeref:typename:unsigned char	file:
+head	bshell/src/list.h	/^    void *head;$/;"	m	struct:list	typeref:typename:void *
+hexDump	bshell/src/helper.c	/^void hexDump(char *desc, void *addr, int len, int offset) {$/;"	f	typeref:typename:void
+len	bshell/src/stringbuffer.h	/^    size_t len;$/;"	m	struct:__anon45e892ac0108	typeref:typename:size_t
+len	bshell/src/tokenscanner.c	/^        size_t len=strlen(yytext)+1;$/;"	v	typeref:typename:size_t
+len	bshell/src/types.h	/^    int len;$/;"	m	struct:token_string_seq_t	typeref:typename:int
+list	bshell/src/list.h	/^typedef struct list {$/;"	s
+list	bshell/src/tokenparser.h	/^    List *list;$/;"	m	union:YYSTYPE	typeref:typename:List *
+list_append	bshell/src/list.c	/^List * list_append(void * element, List * tail){$/;"	f	typeref:typename:List *
+main	bshell/src/shell.c	/^int main(int argc, char *argv[], char **envp) {$/;"	f	typeref:typename:int
+objs	bshell/src/Makefile	/^objs := shell.o command.o tokenparser.o tokenscanner.o helper.o list.o statuslist.o execute.o re/;"	m
+position	bshell/src/types.h	/^    int position;$/;"	m	struct:token_string_seq_t	typeref:typename:int
+print_redirection	bshell/src/command.c	/^void print_redirection(int indent, Redirection * r){$/;"	f	typeref:typename:void
+r_fd	bshell/src/command.h	/^        int r_fd;         \/* file descriptor of source or target *\/$/;"	m	union:__anondea41bda0408::__anondea41bda050a	typeref:typename:int
+r_file	bshell/src/command.h	/^        char * r_file;    \/* full filename of source or target *\/$/;"	m	union:__anondea41bda0408::__anondea41bda050a	typeref:typename:char *
+r_mode	bshell/src/command.h	/^    RedirectionMode r_mode;          \/* controls how fd is used (READ\/WRITE\/APPEND) *\/$/;"	m	struct:__anondea41bda0408	typeref:typename:RedirectionMode
+r_type	bshell/src/command.h	/^    RedirectionType r_type;$/;"	m	struct:__anondea41bda0408	typeref:typename:RedirectionType
+redirection	bshell/src/tokenparser.h	/^    Redirection *redirection;$/;"	m	union:YYSTYPE	typeref:typename:Redirection *
+redirections	bshell/src/command.h	/^  List *redirections;$/;"	m	struct:SimpleCommand	typeref:typename:List *
+ret	bshell/src/tokenparser.c	/^int ret=0;$/;"	v	typeref:typename:int
+shell	bshell/src/Makefile	/^shell: $(objs) $(LDFLAGS)$/;"	t
+shell_pid	bshell/src/shell.c	/^int shell_pid;$/;"	v	typeref:typename:int
+simple_cmd	bshell/src/tokenparser.h	/^    SimpleCommand *simple_cmd;$/;"	m	union:YYSTYPE	typeref:typename:SimpleCommand *
+simple_command_new	bshell/src/command.c	/^SimpleCommand * simple_command_new(int len, char ** tokens, List *redirections, int background){$/;"	f	typeref:typename:SimpleCommand *
+simple_command_print	bshell/src/command.c	/^void simple_command_print(int indent, SimpleCommand *cmd_s){$/;"	f	typeref:typename:void
+str	bshell/src/tokenparser.h	/^    char *str;$/;"	m	union:YYSTYPE	typeref:typename:char *
+str	bshell/src/types.h	/^    char ** str;$/;"	m	struct:token_string_seq_t	typeref:typename:char **
+str_buffer	bshell/src/tokenparser.c	/^char ** str_buffer;$/;"	v	typeref:typename:char **
+string_buffer_append_formatted	bshell/src/stringbuffer.c	/^void string_buffer_append_formatted(StringBuffer *output, const char *fmt, ...) {$/;"	f	typeref:typename:void
+string_buffer_clear	bshell/src/stringbuffer.c	/^void string_buffer_clear(StringBuffer *str) {$/;"	f	typeref:typename:void
+string_buffer_ensure_capacity	bshell/src/stringbuffer.c	/^size_t string_buffer_ensure_capacity(StringBuffer *str, size_t requested_cap) {$/;"	f	typeref:typename:size_t
+string_buffer_new	bshell/src/stringbuffer.c	/^StringBuffer string_buffer_new(size_t initial_capacity) {$/;"	f	typeref:typename:StringBuffer
+tail	bshell/src/list.h	/^    struct list *tail;$/;"	m	struct:list	typeref:struct:list *
+token_string_seq_t	bshell/src/types.h	/^typedef struct token_string_seq_t{$/;"	s
+token_string_seq_t	bshell/src/types.h	/^} token_string_seq_t;$/;"	t	typeref:struct:token_string_seq_t
+tokenparser.c	bshell/src/Makefile	/^tokenparser.c tokenparser.h: tokenparser.y$/;"	t
+tokenparser.h	bshell/src/Makefile	/^tokenparser.c tokenparser.h: tokenparser.y$/;"	t
+tokenscanner.c	bshell/src/Makefile	/^tokenscanner.c: tokenscanner.l tokenparser.h$/;"	t
+tokseq	bshell/src/tokenparser.h	/^    token_string_seq_t tokseq;$/;"	m	union:YYSTYPE	typeref:typename:token_string_seq_t
+u	bshell/src/command.h	/^    } u;$/;"	m	struct:__anondea41bda0408	typeref:union:__anondea41bda0408::__anondea41bda050a
+unput	bshell/src/tokenscanner.c	/^#define unput(/;"	d	file:
+unquote	bshell/src/execute.c	/^void unquote(char * s){$/;"	f	typeref:typename:void
+unquote_command	bshell/src/execute.c	/^void unquote_command(Command *cmd){$/;"	f	typeref:typename:void
+unquote_command_tokens	bshell/src/execute.c	/^void unquote_command_tokens(char ** tokens){$/;"	f	typeref:typename:void
+unquote_redirect_filenames	bshell/src/execute.c	/^void unquote_redirect_filenames(List *redirections){$/;"	f	typeref:typename:void
+yy_accept	bshell/src/tokenscanner.c	/^static const flex_int16_t yy_accept[21] =$/;"	v	typeref:typename:const flex_int16_t[21]	file:
+yy_act	bshell/src/tokenscanner.c	/^	int yy_act;$/;"	v	typeref:typename:int
+yy_amount_of_matched_text	bshell/src/tokenscanner.c	/^		int yy_amount_of_matched_text = (int) (yy_cp - (yytext_ptr)) - 1;$/;"	v	typeref:typename:int
+yy_at_bol	bshell/src/tokenscanner.c	/^	int yy_at_bol;$/;"	m	struct:yy_buffer_state	typeref:typename:int	file:
+yy_base	bshell/src/tokenscanner.c	/^static const flex_int16_t yy_base[22] =$/;"	v	typeref:typename:const flex_int16_t[22]	file:
+yy_bp	bshell/src/tokenscanner.c	/^	char *yy_cp, *yy_bp;$/;"	v	typeref:typename:char *
+yy_bs_column	bshell/src/tokenscanner.c	/^    int yy_bs_column; \/**< The column count. *\/$/;"	m	struct:yy_buffer_state	typeref:typename:int	file:
+yy_bs_lineno	bshell/src/tokenscanner.c	/^    int yy_bs_lineno; \/**< The line count. *\/$/;"	m	struct:yy_buffer_state	typeref:typename:int	file:
+yy_buf_pos	bshell/src/tokenscanner.c	/^	char *yy_buf_pos;		\/* current position in input buffer *\/$/;"	m	struct:yy_buffer_state	typeref:typename:char *	file:
+yy_buf_size	bshell/src/tokenscanner.c	/^	int yy_buf_size;$/;"	m	struct:yy_buffer_state	typeref:typename:int	file:
+yy_buffer_stack	bshell/src/tokenscanner.c	/^static YY_BUFFER_STATE * yy_buffer_stack = NULL; \/**< Stack as an array. *\/$/;"	v	typeref:typename:YY_BUFFER_STATE *	file:
+yy_buffer_stack_max	bshell/src/tokenscanner.c	/^static size_t yy_buffer_stack_max = 0; \/**< capacity of stack. *\/$/;"	v	typeref:typename:size_t	file:
+yy_buffer_stack_top	bshell/src/tokenscanner.c	/^static size_t yy_buffer_stack_top = 0; \/**< index of top of stack. *\/$/;"	v	typeref:typename:size_t	file:
+yy_buffer_state	bshell/src/tokenscanner.c	/^struct yy_buffer_state$/;"	s	file:
+yy_buffer_status	bshell/src/tokenscanner.c	/^	int yy_buffer_status;$/;"	m	struct:yy_buffer_state	typeref:typename:int	file:
+yy_c	bshell/src/tokenscanner.c	/^			YY_CHAR yy_c = yy_ec[YY_SC_TO_UI(*yy_cp)] ;$/;"	v	typeref:typename:YY_CHAR
+yy_c_buf_p	bshell/src/tokenscanner.c	/^static char *yy_c_buf_p = NULL;$/;"	v	typeref:typename:char *	file:
+yy_ch_buf	bshell/src/tokenscanner.c	/^	char *yy_ch_buf;		\/* input buffer *\/$/;"	m	struct:yy_buffer_state	typeref:typename:char *	file:
+yy_chk	bshell/src/tokenscanner.c	/^static const flex_int16_t yy_chk[30] =$/;"	v	typeref:typename:const flex_int16_t[30]	file:
+yy_cp	bshell/src/tokenscanner.c	/^	char *yy_cp, *yy_bp;$/;"	v	typeref:typename:char *
+yy_create_buffer	bshell/src/tokenscanner.c	/^    YY_BUFFER_STATE yy_create_buffer  (FILE * file, int  size )$/;"	f	typeref:typename:YY_BUFFER_STATE
+yy_current_state	bshell/src/tokenscanner.c	/^	yy_state_type yy_current_state;$/;"	v	typeref:typename:yy_state_type
+yy_def	bshell/src/tokenscanner.c	/^static const flex_int16_t yy_def[22] =$/;"	v	typeref:typename:const flex_int16_t[22]	file:
+yy_delete_buffer	bshell/src/tokenscanner.c	/^    void yy_delete_buffer (YY_BUFFER_STATE  b )$/;"	f	typeref:typename:void
+yy_did_buffer_switch_on_eof	bshell/src/tokenscanner.c	/^static int yy_did_buffer_switch_on_eof;$/;"	v	typeref:typename:int	file:
+yy_ec	bshell/src/tokenscanner.c	/^static const YY_CHAR yy_ec[256] =$/;"	v	typeref:typename:const YY_CHAR[256]	file:
+yy_fatal_error	bshell/src/tokenscanner.c	/^static void yynoreturn yy_fatal_error (const char* msg )$/;"	f	typeref:typename:void yynoreturn	file:
+yy_fill_buffer	bshell/src/tokenscanner.c	/^	int yy_fill_buffer;$/;"	m	struct:yy_buffer_state	typeref:typename:int	file:
+yy_flex_debug	bshell/src/tokenscanner.c	/^int yy_flex_debug = 0;$/;"	v	typeref:typename:int
+yy_flex_strlen	bshell/src/tokenscanner.c	/^static int yy_flex_strlen (const char * s )$/;"	f	typeref:typename:int	file:
+yy_flex_strncpy	bshell/src/tokenscanner.c	/^static void yy_flex_strncpy (char* s1, const char * s2, int n )$/;"	f	typeref:typename:void	file:
+yy_flush_buffer	bshell/src/tokenscanner.c	/^    void yy_flush_buffer (YY_BUFFER_STATE  b )$/;"	f	typeref:typename:void
+yy_get_next_buffer	bshell/src/tokenscanner.c	/^static int yy_get_next_buffer (void)$/;"	f	typeref:typename:int	file:
+yy_get_previous_state	bshell/src/tokenscanner.c	/^    static yy_state_type yy_get_previous_state (void)$/;"	f	typeref:typename:yy_state_type	file:
+yy_getc	bshell/src/readlineparsing.c	/^int yy_getc () {$/;"	f	typeref:typename:int
+yy_hold_char	bshell/src/tokenscanner.c	/^static char yy_hold_char;$/;"	v	typeref:typename:char	file:
+yy_init	bshell/src/tokenscanner.c	/^static int yy_init = 0;		\/* whether we need to initialize *\/$/;"	v	typeref:typename:int	file:
+yy_init_buffer	bshell/src/tokenscanner.c	/^    static void yy_init_buffer  (YY_BUFFER_STATE  b, FILE * file )$/;"	f	typeref:typename:void	file:
+yy_init_globals	bshell/src/tokenscanner.c	/^static int yy_init_globals (void)$/;"	f	typeref:typename:int	file:
+yy_input_file	bshell/src/tokenscanner.c	/^	FILE *yy_input_file;$/;"	m	struct:yy_buffer_state	typeref:typename:FILE *	file:
+yy_is_interactive	bshell/src/tokenscanner.c	/^	int yy_is_interactive;$/;"	m	struct:yy_buffer_state	typeref:typename:int	file:
+yy_is_our_buffer	bshell/src/tokenscanner.c	/^	int yy_is_our_buffer;$/;"	m	struct:yy_buffer_state	typeref:typename:int	file:
+yy_last_accepting_cpos	bshell/src/tokenscanner.c	/^static char *yy_last_accepting_cpos;$/;"	v	typeref:typename:char *	file:
+yy_last_accepting_state	bshell/src/tokenscanner.c	/^static yy_state_type yy_last_accepting_state;$/;"	v	typeref:typename:yy_state_type	file:
+yy_load_buffer_state	bshell/src/tokenscanner.c	/^static void yy_load_buffer_state  (void)$/;"	f	typeref:typename:void	file:
+yy_meta	bshell/src/tokenscanner.c	/^static const YY_CHAR yy_meta[10] =$/;"	v	typeref:typename:const YY_CHAR[10]	file:
+yy_n_chars	bshell/src/tokenscanner.c	/^	int yy_n_chars;$/;"	m	struct:yy_buffer_state	typeref:typename:int	file:
+yy_n_chars	bshell/src/tokenscanner.c	/^static int yy_n_chars;		\/* number of characters read into yy_ch_buf *\/$/;"	v	typeref:typename:int	file:
+yy_new_buffer	bshell/src/tokenscanner.c	/^#define yy_new_buffer /;"	d	file:
+yy_next_state	bshell/src/tokenscanner.c	/^			yy_state_type yy_next_state;$/;"	v	typeref:typename:yy_state_type
+yy_nxt	bshell/src/tokenscanner.c	/^	flex_int32_t yy_nxt;$/;"	m	struct:yy_trans_info	typeref:typename:flex_int32_t	file:
+yy_nxt	bshell/src/tokenscanner.c	/^static const flex_int16_t yy_nxt[30] =$/;"	v	typeref:typename:const flex_int16_t[30]	file:
+yy_readline_get	bshell/src/readlineparsing.c	/^yy_readline_get (){$/;"	f	typeref:typename:int	file:
+yy_reduce_print	bshell/src/tokenparser.c	/^yy_reduce_print (yy_state_t *yyssp, YYSTYPE *yyvsp,$/;"	f	typeref:typename:void	file:
+yy_scan_buffer	bshell/src/tokenscanner.c	/^YY_BUFFER_STATE yy_scan_buffer  (char * base, yy_size_t  size )$/;"	f	typeref:typename:YY_BUFFER_STATE
+yy_scan_bytes	bshell/src/tokenscanner.c	/^YY_BUFFER_STATE yy_scan_bytes  (const char * yybytes, int  _yybytes_len )$/;"	f	typeref:typename:YY_BUFFER_STATE
+yy_scan_string	bshell/src/tokenscanner.c	/^YY_BUFFER_STATE yy_scan_string (const char * yystr )$/;"	f	typeref:typename:YY_BUFFER_STATE
+yy_set_bol	bshell/src/tokenscanner.c	/^#define yy_set_bol(/;"	d	file:
+yy_set_interactive	bshell/src/tokenscanner.c	/^#define yy_set_interactive(/;"	d	file:
+yy_size_t	bshell/src/tokenscanner.c	/^typedef size_t yy_size_t;$/;"	t	typeref:typename:size_t	file:
+yy_stack_print	bshell/src/tokenparser.c	/^yy_stack_print (yy_state_t *yybottom, yy_state_t *yytop)$/;"	f	typeref:typename:void	file:
+yy_start	bshell/src/tokenscanner.c	/^static int yy_start = 0;	\/* start state number *\/$/;"	v	typeref:typename:int	file:
+yy_state_fast_t	bshell/src/tokenparser.c	/^typedef int yy_state_fast_t;$/;"	t	typeref:typename:int	file:
+yy_state_t	bshell/src/tokenparser.c	/^typedef yytype_int8 yy_state_t;$/;"	t	typeref:typename:yytype_int8	file:
+yy_state_type	bshell/src/tokenscanner.c	/^typedef int yy_state_type;$/;"	t	typeref:typename:int	file:
+yy_switch_to_buffer	bshell/src/tokenscanner.c	/^    void yy_switch_to_buffer  (YY_BUFFER_STATE  new_buffer )$/;"	f	typeref:typename:void
+yy_symbol_print	bshell/src/tokenparser.c	/^yy_symbol_print (FILE *yyo,$/;"	f	typeref:typename:void	file:
+yy_symbol_value_print	bshell/src/tokenparser.c	/^yy_symbol_value_print (FILE *yyo,$/;"	f	typeref:typename:void	file:
+yy_syntax_error_arguments	bshell/src/tokenparser.c	/^yy_syntax_error_arguments (const yypcontext_t *yyctx,$/;"	f	typeref:typename:int	file:
+yy_trans_info	bshell/src/tokenscanner.c	/^struct yy_trans_info$/;"	s	file:
+yy_try_NUL_trans	bshell/src/tokenscanner.c	/^    static yy_state_type yy_try_NUL_trans  (yy_state_type yy_current_state )$/;"	f	typeref:typename:yy_state_type	file:
+yy_verify	bshell/src/tokenscanner.c	/^	flex_int32_t yy_verify;$/;"	m	struct:yy_trans_info	typeref:typename:flex_int32_t	file:
+yyalloc	bshell/src/tokenparser.c	/^union yyalloc$/;"	u	file:
+yyalloc	bshell/src/tokenscanner.c	/^void *yyalloc (yy_size_t  size )$/;"	f	typeref:typename:void *
+yychar	bshell/src/tokenparser.c	/^int yychar;$/;"	v	typeref:typename:int
+yycheck	bshell/src/tokenparser.c	/^static const yytype_int8 yycheck[] =$/;"	v	typeref:typename:const yytype_int8[]	file:
+yyclearin	bshell/src/tokenparser.c	/^#define yyclearin /;"	d	file:
+yyconst	bshell/src/tokenscanner.c	/^#define yyconst /;"	d	file:
+yydebug	bshell/src/tokenparser.c	/^int yydebug;$/;"	v	typeref:typename:int
+yydefact	bshell/src/tokenparser.c	/^static const yytype_int8 yydefact[] =$/;"	v	typeref:typename:const yytype_int8[]	file:
+yydefgoto	bshell/src/tokenparser.c	/^static const yytype_int8 yydefgoto[] =$/;"	v	typeref:typename:const yytype_int8[]	file:
+yydestruct	bshell/src/tokenparser.c	/^yydestruct (const char *yymsg,$/;"	f	typeref:typename:void	file:
+yyensure_buffer_stack	bshell/src/tokenscanner.c	/^static void yyensure_buffer_stack (void)$/;"	f	typeref:typename:void	file:
+yyerrok	bshell/src/tokenparser.c	/^#define yyerrok /;"	d	file:
+yyerror	bshell/src/tokenparser.c	/^void yyerror (char const *s) {$/;"	f	typeref:typename:void
+yyfree	bshell/src/tokenscanner.c	/^void yyfree (void * ptr )$/;"	f	typeref:typename:void
+yyget_debug	bshell/src/tokenscanner.c	/^int yyget_debug  (void)$/;"	f	typeref:typename:int
+yyget_in	bshell/src/tokenscanner.c	/^FILE *yyget_in  (void)$/;"	f	typeref:typename:FILE *
+yyget_leng	bshell/src/tokenscanner.c	/^int yyget_leng  (void)$/;"	f	typeref:typename:int
+yyget_lineno	bshell/src/tokenscanner.c	/^int yyget_lineno  (void)$/;"	f	typeref:typename:int
+yyget_out	bshell/src/tokenscanner.c	/^FILE *yyget_out  (void)$/;"	f	typeref:typename:FILE *
+yyget_text	bshell/src/tokenscanner.c	/^char *yyget_text  (void)$/;"	f	typeref:typename:char *
+yyin	bshell/src/tokenscanner.c	/^FILE *yyin = NULL, *yyout = NULL;$/;"	v	typeref:typename:FILE *
+yyinput	bshell/src/tokenscanner.c	/^    static int yyinput (void)$/;"	f	typeref:typename:int	file:
+yyleng	bshell/src/tokenscanner.c	/^int yyleng;$/;"	v	typeref:typename:int
+yyless	bshell/src/tokenscanner.c	/^#define yyless(/;"	d	file:
+yylex_destroy	bshell/src/tokenscanner.c	/^int yylex_destroy  (void)$/;"	f	typeref:typename:int
+yylineno	bshell/src/tokenscanner.c	/^int yylineno = 1;$/;"	v	typeref:typename:int
+yylval	bshell/src/tokenparser.c	/^YYSTYPE yylval;$/;"	v	typeref:typename:YYSTYPE
+yymore	bshell/src/tokenscanner.c	/^#define yymore(/;"	d	file:
+yynerrs	bshell/src/tokenparser.c	/^int yynerrs;$/;"	v	typeref:typename:int
+yynoreturn	bshell/src/tokenscanner.c	/^#define yynoreturn /;"	d	file:
+yynoreturn	bshell/src/tokenscanner.c	/^#define yynoreturn$/;"	d	file:
+yyout	bshell/src/tokenscanner.c	/^FILE *yyin = NULL, *yyout = NULL;$/;"	v	typeref:typename:FILE *
+yypact	bshell/src/tokenparser.c	/^static const yytype_int8 yypact[] =$/;"	v	typeref:typename:const yytype_int8[]	file:
+yypact_value_is_default	bshell/src/tokenparser.c	/^#define yypact_value_is_default(/;"	d	file:
+yyparse	bshell/src/tokenparser.c	/^yyparse (void)$/;"	f	typeref:typename:int
+yypcontext_expected_tokens	bshell/src/tokenparser.c	/^yypcontext_expected_tokens (const yypcontext_t *yyctx,$/;"	f	typeref:typename:int	file:
+yypcontext_t	bshell/src/tokenparser.c	/^} yypcontext_t;$/;"	t	typeref:struct:__anon1e69fd440208	file:
+yypgoto	bshell/src/tokenparser.c	/^static const yytype_int8 yypgoto[] =$/;"	v	typeref:typename:const yytype_int8[]	file:
+yypop_buffer_state	bshell/src/tokenscanner.c	/^void yypop_buffer_state (void)$/;"	f	typeref:typename:void
+yypush_buffer_state	bshell/src/tokenscanner.c	/^void yypush_buffer_state (YY_BUFFER_STATE new_buffer )$/;"	f	typeref:typename:void
+yyr1	bshell/src/tokenparser.c	/^static const yytype_int8 yyr1[] =$/;"	v	typeref:typename:const yytype_int8[]	file:
+yyr2	bshell/src/tokenparser.c	/^static const yytype_int8 yyr2[] =$/;"	v	typeref:typename:const yytype_int8[]	file:
+yyrealloc	bshell/src/tokenscanner.c	/^void *yyrealloc  (void * ptr, yy_size_t  size )$/;"	f	typeref:typename:void *
+yyrestart	bshell/src/tokenscanner.c	/^    void yyrestart  (FILE * input_file )$/;"	f	typeref:typename:void
+yyrline	bshell/src/tokenparser.c	/^static const yytype_uint8 yyrline[] =$/;"	v	typeref:typename:const yytype_uint8[]	file:
+yyset_debug	bshell/src/tokenscanner.c	/^void yyset_debug (int  _bdebug )$/;"	f	typeref:typename:void
+yyset_in	bshell/src/tokenscanner.c	/^void yyset_in (FILE *  _in_str )$/;"	f	typeref:typename:void
+yyset_lineno	bshell/src/tokenscanner.c	/^void yyset_lineno (int  _line_number )$/;"	f	typeref:typename:void
+yyset_out	bshell/src/tokenscanner.c	/^void yyset_out (FILE *  _out_str )$/;"	f	typeref:typename:void
+yyss_alloc	bshell/src/tokenparser.c	/^  yy_state_t yyss_alloc;$/;"	m	union:yyalloc	typeref:typename:yy_state_t	file:
+yyssp	bshell/src/tokenparser.c	/^  yy_state_t *yyssp;$/;"	m	struct:__anon1e69fd440208	typeref:typename:yy_state_t *	file:
+yystos	bshell/src/tokenparser.c	/^static const yytype_int8 yystos[] =$/;"	v	typeref:typename:const yytype_int8[]	file:
+yystpcpy	bshell/src/tokenparser.c	/^#  define yystpcpy /;"	d	file:
+yystpcpy	bshell/src/tokenparser.c	/^yystpcpy (char *yydest, const char *yysrc)$/;"	f	typeref:typename:char *	file:
+yystrlen	bshell/src/tokenparser.c	/^#  define yystrlen(/;"	d	file:
+yystrlen	bshell/src/tokenparser.c	/^yystrlen (const char *yystr)$/;"	f	typeref:typename:YYPTRDIFF_T	file:
+yysymbol_kind_t	bshell/src/tokenparser.c	/^enum yysymbol_kind_t$/;"	g	file:
+yysymbol_kind_t	bshell/src/tokenparser.c	/^typedef enum yysymbol_kind_t yysymbol_kind_t;$/;"	t	typeref:enum:yysymbol_kind_t	file:
+yysymbol_name	bshell/src/tokenparser.c	/^yysymbol_name (yysymbol_kind_t yysymbol)$/;"	f	typeref:typename:const char *	file:
+yysyntax_error	bshell/src/tokenparser.c	/^yysyntax_error (YYPTRDIFF_T *yymsg_alloc, char **yymsg,$/;"	f	typeref:typename:int	file:
+yytable	bshell/src/tokenparser.c	/^static const yytype_int8 yytable[] =$/;"	v	typeref:typename:const yytype_int8[]	file:
+yytable_value_is_error	bshell/src/tokenparser.c	/^#define yytable_value_is_error(/;"	d	file:
+yyterminate	bshell/src/tokenscanner.c	/^#define yyterminate(/;"	d	file:
+yytext	bshell/src/tokenscanner.c	/^char *yytext;$/;"	v	typeref:typename:char *
+yytext_ptr	bshell/src/tokenscanner.c	/^#define yytext_ptr /;"	d	file:
+yytname	bshell/src/tokenparser.c	/^static const char *const yytname[] =$/;"	v	typeref:typename:const char * const[]	file:
+yytnamerr	bshell/src/tokenparser.c	/^yytnamerr (char *yyres, const char *yystr)$/;"	f	typeref:typename:YYPTRDIFF_T	file:
+yytoken	bshell/src/tokenparser.c	/^  yysymbol_kind_t yytoken;$/;"	m	struct:__anon1e69fd440208	typeref:typename:yysymbol_kind_t	file:
+yytoken_kind_t	bshell/src/tokenparser.h	/^  typedef enum yytokentype yytoken_kind_t;$/;"	t	typeref:enum:yytokentype
+yytokentype	bshell/src/tokenparser.h	/^  enum yytokentype$/;"	g
+yytranslate	bshell/src/tokenparser.c	/^static const yytype_int8 yytranslate[] =$/;"	v	typeref:typename:const yytype_int8[]	file:
+yytype_int16	bshell/src/tokenparser.c	/^typedef __INT_LEAST16_TYPE__ yytype_int16;$/;"	t	typeref:typename:__INT_LEAST16_TYPE__	file:
+yytype_int16	bshell/src/tokenparser.c	/^typedef int_least16_t yytype_int16;$/;"	t	typeref:typename:int_least16_t	file:
+yytype_int16	bshell/src/tokenparser.c	/^typedef short yytype_int16;$/;"	t	typeref:typename:short	file:
+yytype_int8	bshell/src/tokenparser.c	/^typedef __INT_LEAST8_TYPE__ yytype_int8;$/;"	t	typeref:typename:__INT_LEAST8_TYPE__	file:
+yytype_int8	bshell/src/tokenparser.c	/^typedef int_least8_t yytype_int8;$/;"	t	typeref:typename:int_least8_t	file:
+yytype_int8	bshell/src/tokenparser.c	/^typedef signed char yytype_int8;$/;"	t	typeref:typename:signed char	file:
+yytype_uint16	bshell/src/tokenparser.c	/^typedef __UINT_LEAST16_TYPE__ yytype_uint16;$/;"	t	typeref:typename:__UINT_LEAST16_TYPE__	file:
+yytype_uint16	bshell/src/tokenparser.c	/^typedef int yytype_uint16;$/;"	t	typeref:typename:int	file:
+yytype_uint16	bshell/src/tokenparser.c	/^typedef uint_least16_t yytype_uint16;$/;"	t	typeref:typename:uint_least16_t	file:
+yytype_uint16	bshell/src/tokenparser.c	/^typedef unsigned short yytype_uint16;$/;"	t	typeref:typename:unsigned short	file:
+yytype_uint8	bshell/src/tokenparser.c	/^typedef __UINT_LEAST8_TYPE__ yytype_uint8;$/;"	t	typeref:typename:__UINT_LEAST8_TYPE__	file:
+yytype_uint8	bshell/src/tokenparser.c	/^typedef short yytype_uint8;$/;"	t	typeref:typename:short	file:
+yytype_uint8	bshell/src/tokenparser.c	/^typedef uint_least8_t yytype_uint8;$/;"	t	typeref:typename:uint_least8_t	file:
+yytype_uint8	bshell/src/tokenparser.c	/^typedef unsigned char yytype_uint8;$/;"	t	typeref:typename:unsigned char	file:
+yyvs_alloc	bshell/src/tokenparser.c	/^  YYSTYPE yyvs_alloc;$/;"	m	union:yyalloc	typeref:typename:YYSTYPE	file:
+yywrap	bshell/src/tokenscanner.c	/^int yywrap(){$/;"	f	typeref:typename:int
