@@ -1,0 +1,97 @@
+program --> statementList EOF
+
+statementList --> statement statementList | ­epsilon
+
+statement --> IfStmt
+             |ReturnStmt
+             |WhileStmt
+             |ExpressionStmt
+             |BlockStmt
+             |VarDeclStmt
+             |FunctionDeclStmt
+
+IfStmt --> "if" expression BlockStmt ElifElseOpt
+
+ElifElseOpt --> ElifList optElse
+
+ElifList --> ElifStmt ElifList | ­epsilon
+
+optElse --> ElseStmt | ­epsilon
+
+ElifStmt --> "elif" expression BlockStmt
+
+ElseStmt --> "else" BlockStmt
+
+ReturnStmt --> "return" optReturn ";"
+
+optReturn --> expression | ­epsilon
+
+WhileStmt --> "while" expression BlockStmt
+
+ExpressionStmt --> expression ";"
+
+BlockStmt --> "{" statementList "}"
+
+VarDeclStmt --> "var" identifier "=" expression ";"
+
+FunctionDeclStmt --> "fun" identifier "(" optParameters ")" BlockStmt
+
+optParameters --> parameters | epsilon
+
+parameters --> identifier identTail
+
+identTail --> "," identifier identTail | epsilon
+
+expression --> assignment 
+
+assignment --> or assignTail
+
+assignTail --> "=" assignment | epsilon
+
+or --> and orTail
+
+orTail --> "or" and orTail | epsilon
+
+and --> equality andTail
+
+andTail --> "and" equality andTail | epsilon
+
+equality --> comparison equalityTail
+
+equalityTail --> "==" comparison equalityTail 
+                | "!=" comparison equalityTail 
+                | epsilon 
+
+comparison --> term comparisonTail
+
+comparisonTail --> "<" term comparisonTail
+                    | "<=" term comparisonTail
+                    | ">" term comparisonTail
+                    | ">=" term comparisonTail
+                    | epsilon
+
+term --> factor termTail
+
+termTail --> "-" factor termTail 
+            | "+" factor termTail
+            | epsilon
+
+factor --> unary factorTail
+
+factorTail --> "/" unary factorTail
+                | "*" unary factorTail
+                | epsilon
+
+unary --> "not" unary | "-" unary | call
+
+call --> primary argList
+
+argList --> "(" optArg ")" argList | epsilon
+
+optArg --> arguments | epsilon
+
+arguments --> expression argTail
+
+argTail --> "," expression argTail | epsilon
+
+primary --> "false" | "true" | "nil" | NUMBER | STRING | identifier | "(" expression ")"

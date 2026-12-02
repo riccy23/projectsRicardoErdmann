@@ -1,0 +1,55 @@
+program = {statement} EOF
+
+statement = IfStmt
+             |ReturnStmt
+             |WhileStmt
+             |ExpressionStmt
+             |BlockStmt
+             |VarDeclStmt
+             |FunctionDeclStmt
+
+IfStmt = "if" expression BlockStmt ElifElseOpt
+
+ElifElseOpt = {ElifStmt} [ElseStmt]
+
+ElifStmt = "elif" expression BlockStmt
+
+ElseStmt = "else" BlockStmt
+
+ReturnStmt = "return" [expression] ";" 
+
+WhileStmt = "while" expression BlockStmt
+
+ExpressionStmt = expression ";"
+
+BlockStmt = "{" {statement} "}"
+
+VarDeclStmt = "var" identifier "=" expression ";"
+
+FunctionDeclStmt = "fun" identifier "(" [ parameters ] ")" BlockStmt
+
+parameters = identifier { "," identifier }
+
+expression = assignment 
+
+assignment = or ["=" assignment] // bei den sem. aktionen wenn etwas != VariableExpr dann Syntaxfehler werfen
+
+or = and {"or" and}
+
+and = equality {"and" equality}
+
+equality = comparison {("==" | "!=") comparison}
+
+comparison = term {("<" | "<=" | ">" | ">=") term}
+
+term = factor {("-" | "+") factor}
+
+factor = unary {("/" | "*") unary}
+
+unary = ("not" | "-") unary | call
+
+call = primary {"("[arguments]")"} //weil z.B bei verschachtelten Funktionen "var x = f(1)(2);"//Irgendwas muss bei den semantics beachtet werden
+
+arguments = expression { "," expression }
+
+primary = "false" | "true" | "nil" | NUMBER | STRING | identifier | "(" expression ")"
